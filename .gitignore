@@ -1,0 +1,12 @@
+data/raw/*.csv
+data/raw/*.txt
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.streamlit/
+.DS_Store
