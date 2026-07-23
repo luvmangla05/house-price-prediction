@@ -6,6 +6,9 @@ Predicts house sale prices using Ridge Regression, trained on the Kaggle
 "House Prices - Advanced Regression Techniques" (Ames, Iowa) dataset.
 Built for the Aptcoder AI/ML Internship — Track A (Tabular Prediction, Regression).
 
+## Screenshots 
+<img width="1080" height="1920" alt="Screenshot (366)" src="https://github.com/user-attachments/assets/24de1d5d-c116-44ce-8ecc-26c41df55fd7" />
+
 ## Architecture
 
 ```
