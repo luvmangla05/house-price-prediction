@@ -1,6 +1,7 @@
 # House Price Prediction — Ames Housing Dataset
 
-Deployed Link: https://real-estate-cost.streamlit.app/
+Deployed Link: https://real-estate-cost.streamlit.app/ 
+<br>
 Predicts house sale prices using Ridge Regression, trained on the Kaggle
 "House Prices - Advanced Regression Techniques" (Ames, Iowa) dataset.
 Built for the Aptcoder AI/ML Internship — Track A (Tabular Prediction, Regression).
