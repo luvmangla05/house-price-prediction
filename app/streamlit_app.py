@@ -56,7 +56,7 @@ QUALITY_LABELS = ['Po', 'Fa', 'TA', 'Gd', 'Ex']  # Poor -> Excellent
 # ---------------------------------------------------------------------------
 
 st.title("🏠 House Price Predictor")
-st.caption("Ames Housing dataset · Ridge Regression · Aptcoder AI/ML Internship — Track A")
+st.caption("Ames Housing dataset · Ridge Regression | Luv Mangla")
 
 st.write(
     "Fill in the key details of a house below. Any field not shown is filled "
