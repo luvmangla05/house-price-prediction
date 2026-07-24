@@ -4,6 +4,7 @@ Deployed Link: https://real-estate-cost.streamlit.app/
 <br>
 Predicts house sale prices using Ridge Regression, trained on the Kaggle
 "House Prices - Advanced Regression Techniques" (Ames, Iowa) dataset.
+<br>
 Built during AI/ML Summer Internship. 
 
 ## Screenshots 
